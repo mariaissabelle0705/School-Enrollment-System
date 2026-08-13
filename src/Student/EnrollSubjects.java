@@ -83,8 +83,8 @@ public class EnrollSubjects extends JFrame {
 		JLabel lblSchoolName = new JLabel("Nexus University");
 		lblSchoolName.setHorizontalAlignment(SwingConstants.LEFT);
 		lblSchoolName.setForeground(Color.WHITE);
-		lblSchoolName.setFont(new Font("Arial", Font.PLAIN, 25));
-		lblSchoolName.setBounds(29, 23, 198, 30);
+		lblSchoolName.setFont(new Font("Arial", Font.BOLD, 25));
+		lblSchoolName.setBounds(29, 23, 312, 30);
 		panel.add(lblSchoolName);
 		
 		String name = userStudent(user.getUser_id()).getLast_name() + ", " + userStudent(user.getUser_id()).getFirst_name() + " " + userStudent(user.getUser_id()).getMiddle_name();
@@ -409,7 +409,7 @@ public class EnrollSubjects extends JFrame {
 	        model.addColumn("Faculty");
 	        model.addColumn("Schedule");
 	        model.addColumn("Room");
-	        model.addColumn("Capacity");
+	        model.addColumn("Slots Left");
 	        model.addColumn("School Year");
 	        model.addColumn("Semester");
 

@@ -76,8 +76,8 @@ public class HomeRegistrar extends JFrame {
 		JLabel lblSchoolName = new JLabel("Nexus University");
 		lblSchoolName.setHorizontalAlignment(SwingConstants.LEFT);
 		lblSchoolName.setForeground(Color.WHITE);
-		lblSchoolName.setFont(new Font("Arial", Font.PLAIN, 25));
-		lblSchoolName.setBounds(29, 23, 198, 30);
+		lblSchoolName.setFont(new Font("Arial", Font.BOLD, 25));
+		lblSchoolName.setBounds(29, 23, 264, 30);
 		panel.add(lblSchoolName);
 		
 		
